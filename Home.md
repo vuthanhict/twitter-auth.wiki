@@ -1,3 +1,6 @@
+Register twitter account and create application.
+https://apps.twitter.com
+
 
 **Read more**
 [Implementing sign in with twitter](https://developer.twitter.com/en/docs/twitter-for-websites/log-in-with-twitter/guides/implementing-sign-in-with-twitter)
